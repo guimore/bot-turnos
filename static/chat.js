@@ -16,6 +16,7 @@ document.getElementById('enviar').addEventListener('click', async () => {
     fecha: document.getElementById('fecha').value,
     hora: document.getElementById('hora').value,
     cliente: document.getElementById('cliente').value,
+    email: document.getElementById('email').value, // <-- NUEVO
   };
   agregar('Vos', `${payload.mensaje} (${payload.fecha} ${payload.hora})`);
   try {

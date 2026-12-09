@@ -1,11 +1,15 @@
+version: '3.8'
+
 services:
-  turnos:
+  bot:
     build: .
+    container_name: bot-turnos
     ports:
       - "5000:5000"
     volumes:
-      - turnos_data:/app/data
+      - ./data:/app/data
+    env_file:
+      - .env
+    environment:
+      - DB_PATH=/app/data/turnos.db
     restart: unless-stopped
-
-volumes:
-  turnos_data:
