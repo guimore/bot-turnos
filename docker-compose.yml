@@ -1,0 +1,11 @@
+services:
+  turnos:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - turnos_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  turnos_data:

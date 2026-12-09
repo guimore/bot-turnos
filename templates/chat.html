@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bot Turnos</title>
+</head>
+<body style="font-family:sans-serif;max-width:520px;margin:40px auto;">
+  <h3>Prueba Bot de Turnos</h3>
+  <div id="log" style="border:1px solid #ccc;padding:12px;height:260px;overflow-y:auto;margin-bottom:10px;"></div>
+  <input id="fecha" type="date">
+  <input id="hora" placeholder="Hora (ej: 11:00)" style="width:120px;">
+  <input id="cliente" placeholder="Nombre" style="width:120px;"><br><br>
+  <input id="msg" placeholder="Escribí: horarios o reservar turno" style="width:72%;">
+  <button id="enviar">Enviar</button>
+  <script src="{{ url_for('static', filename='chat.js') }}"></script>
+</body>
+</html>
