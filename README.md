@@ -106,5 +106,5 @@ docker run -p 5000:5000 bot-turnos
 
 SysAdmin | DevOps | Cloud & Automation
 
-GitHub: https://github.com/TU-USUARIO
-LinkedIn: https://linkedin.com/in/TU-USUARIO
+GitHub: https://github.com/guimore/bot-turnos
+LinkedIn: https://linkedin.com/in/guido-j-mora
